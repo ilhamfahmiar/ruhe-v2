@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import RuhePreloader from "./RuhePreloader";
+import SectionCatCompanion from "./SectionCatCompanion";
 import SiteHeader from "./SiteHeader";
 import SiteFooter from "./SiteFooter";
 import ConsultationModal from "./ConsultationModal";
@@ -30,6 +31,7 @@ export default function RuheExperience() {
   return (
     <div className="min-h-screen bg-ruhe-midnight text-ruhe-ivory">
       <RuhePreloader />
+      <SectionCatCompanion />
       <SiteHeader onOpenConsultation={() => openConsult()} />
       <main>
         <CinematicHero content={HOMEPAGE_CONTENT.hero} />
