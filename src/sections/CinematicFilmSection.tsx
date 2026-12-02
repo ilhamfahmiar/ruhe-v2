@@ -60,7 +60,7 @@ export default function CinematicFilmSection({
   return (
     <section
       id="film"
-      className="relative overflow-hidden bg-ruhe-midnight-surface py-[88px] text-ruhe-ivory lg:py-[130px]"
+      className="relative overflow-hidden bg-ruhe-midnight-surface py-16 text-ruhe-ivory lg:py-24"
     >
       {/* Subtle midnight radial ambient */}
       <div

@@ -13,11 +13,11 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
   },
 
   hero: {
-    eyebrow: "CURATED JOURNEYS. MEANINGFUL EXPERIENCES.",
+    eyebrow: "CURATED NOCTURNAL JOURNEYS",
     headlineLine1: "BEYOND THE NOISE.",
     headlineLine2: "INTO SERENITY.",
     description:
-      "Discover thoughtfully curated journeys where meaningful experiences, comfort, and the beauty of travel come together.",
+      "A sanctuary on wheels—crafted for unhurried night journeys, calm hospitality, and meaningful stillness.",
     primaryCta: "EXPLORE JOURNEY",
     secondaryCta: "GET TICKET",
     backdropImage: "/images/BG.png",
@@ -26,9 +26,9 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
   philosophy: {
     eyebrow: "THE PHILOSOPHY OF RUHE",
     headline:
-      "Sometimes, the greatest luxury is simply having the time to experience life.",
+      "Luxury is the space to breathe, pause, and feel present.",
     description:
-      "We believe every journey should be more than reaching a destination. It should be an opportunity to discover meaningful moments, appreciate the little details, and experience travel with intention.",
+      "RUHE transforms ordinary night drives into a curated sanctuary—blending tranquil routes, warm cabin hospitality, and intentional stillness.",
     ctaLabel: "DISCOVER OUR STORY",
     image: "/images/IMG_1275.jpg",
     imageAlt: "Ruhe evening road journey atmosphere",
@@ -65,7 +65,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
       index: "01",
       title: "THE JOURNEY",
       description:
-        "Smooth, unhurried road travel designed around space, calm pacing, and the quiet rhythm of the open road.",
+        "Unhurried nocturnal road travel shaped around calm pacing and personal space.",
       ctaLabel: "EXPLORE",
       image: "/images/IMG_1253.jpg",
       imageAlt: "Curated road journey with Ruhe",
@@ -75,7 +75,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
       index: "02",
       title: "THE DESTINATION",
       description:
-        "Thoughtfully selected viewpoints and tranquil stops chosen for atmosphere rather than crowds.",
+        "Quiet viewpoints and tranquil stops selected for atmosphere over crowds.",
       ctaLabel: "EXPLORE",
       image: "/images/IMG_1285.jpg",
       imageAlt: "Serene destination stop during Ruhe trip",
@@ -85,7 +85,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
       index: "03",
       title: "THE MOMENTS",
       description:
-        "Warm hospitality, curated refreshments, and unscripted pauses that stay with you long after returning.",
+        "Warm hospitality, curated refreshments, and pauses that stay with you.",
       ctaLabel: "EXPLORE",
       image: "/images/IMG_1332.jpg",
       imageAlt: "Meaningful travel moments with Ruhe",
@@ -100,7 +100,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
       name: "REGULAR EXPERIENCE",
       experienceType: "Curated Serenity Ride",
       description:
-        "Our essential Ruhe journey crafted for travelers seeking a calm, well-paced escape with thoughtful hospitality from departure to return.",
+        "Essential RUHE night journey for a calm, well-paced escape with thoughtful hospitality.",
       inclusions: [
         "Official Ruhe T-Shirt",
         "Curated Snacks and Drinks",
@@ -118,7 +118,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
       name: "EXCLUSIVE EXPERIENCE",
       experienceType: "Elevated Private Comfort",
       description:
-        "An elevated tier with dedicated priority coordination, enhanced personal comfort, and full access to our signature Ruhe trip inclusions.",
+        "Priority coordination, elevated personal comfort, and full signature RUHE trip inclusions.",
       inclusions: [
         "Official Ruhe T-Shirt",
         "Curated Snacks and Drinks",
@@ -139,7 +139,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
       number: "01",
       title: "Thoughtfully Curated",
       description:
-        "Every route, stop, and timing is planned with intention so nothing feels rushed or ordinary.",
+        "Every route and stop is planned with intention so nothing feels rushed.",
       image: "/images/IMG_1253.jpg",
       imageAlt: "Thoughtfully curated route",
     },
@@ -147,7 +147,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
       number: "02",
       title: "Comfort-Focused",
       description:
-        "Calm cabin atmosphere, curated refreshments, and unhurried pacing built around your ease.",
+        "Calm cabin ambiance, curated refreshments, and unhurried pacing.",
       image: "/images/IMG_1275.jpg",
       imageAlt: "Comfort-focused travel",
     },
@@ -155,7 +155,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
       number: "03",
       title: "Personal Attention",
       description:
-        "Attentive hosts who understand your need for space, quiet, and warm, genuine hospitality.",
+        "Attentive hosts who respect your need for space, quiet, and genuine care.",
       image: "/images/IMG_1285.jpg",
       imageAlt: "Personal hospitality attention",
     },
@@ -163,7 +163,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
       number: "04",
       title: "Quality Experience",
       description:
-        "Consistent care in every touchpoint—turning the journey itself into a lasting memory.",
+        "Consistent care in every touchpoint—turning the ride into a lasting memory.",
       image: "/images/DSC02534.jpg",
       imageAlt: "Quality travel experience",
     },
@@ -206,7 +206,7 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
     eyebrow: "OUR STORY",
     headline: "A different perspective on every journey.",
     description:
-      "Born in Surabaya from a simple conviction—that stillness is the birthplace of clarity—Ruhe brings together hospitality, creative direction, and intentional travel.",
+      "Born in Surabaya from one conviction—stillness is the birthplace of clarity—RUHE unites hospitality, creative direction, and intentional night travel.",
     ctaLabel: "MEET RUHE",
     image: "/images/bg2.png",
     signatureImage: "/images/ruheee.png",
@@ -217,29 +217,29 @@ export const HOMEPAGE_CONTENT: HomepageContent = {
         number: "01",
         title: "Creativity",
         description:
-          "We believe that stillness is the birthplace of creativity. From the quiet of the night road, fresh and meaningful ideas emerge naturally.",
+          "Stillness is the birthplace of creativity—from quiet night roads, fresh ideas emerge naturally.",
       },
       {
         number: "02",
         title: "Innovation",
         description:
-          "We are committed to daring innovation—blending curated nocturnal routes, warm cabin ambiance, and effortless hospitality.",
+          "Daring innovation blending curated nocturnal routes, warm cabin ambiance, and effortless hospitality.",
       },
       {
         number: "03",
         title: "Unique",
         description:
-          "We embody a unique philosophy where the journey itself becomes a sanctuary for reflection, inspiration, and lasting memories.",
+          "A sanctuary on wheels where the journey itself becomes space for reflection and lasting calm.",
       },
     ],
     vision:
-      "To become a sanctuary on wheels that inspires calm, comfort, and freedom through every night journey—turning each ride into a meaningful moment of reflection and inner peace.",
+      "To become a sanctuary on wheels that inspires calm, comfort, and inner peace on every night journey.",
     mission:
-      "To deliver intuitive and personalized night-driving experiences that understand the rider’s emotional need for space, quiet, and reflection throughout the journey.",
+      "To deliver personalized night-driving experiences tailored to each guest’s need for space, quiet, and reflection.",
     whatWeDo:
-      "We curate unhurried nocturnal road journeys in Surabaya—combining tranquil routes, warm cabin hospitality, curated refreshments, and thoughtful keepsakes.",
+      "Curated nocturnal road journeys in Surabaya—combining tranquil routes, warm cabin hospitality, refreshments, and keepsakes.",
     whatWeWork:
-      "We work with intentional pacing, personal attention to every guest, and atmospheric route curation so every kilometer feels restorative from departure to return.",
+      "Intentional pacing, personal attention, and atmospheric route curation from departure to return.",
     team: [
       {
         name: "Rafi",

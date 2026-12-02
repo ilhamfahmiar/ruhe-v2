@@ -83,11 +83,11 @@ export default function OurStorySection({ content }: OurStorySectionProps) {
     <section
       ref={sectionRef}
       id="our-story"
-      className="overflow-hidden bg-ruhe-midnight py-24 text-ruhe-ivory md:py-32"
+      className="overflow-hidden bg-ruhe-midnight py-16 text-ruhe-ivory md:py-24"
     >
       <div className="mx-auto max-w-[1440px] px-5 md:px-10 lg:px-20">
         {/* Main 2-col editorial */}
-        <div className="mb-20 grid grid-cols-1 items-center gap-12 md:mb-24 md:grid-cols-2 md:gap-20">
+        <div className="mb-14 grid grid-cols-1 items-center gap-10 md:mb-16 md:grid-cols-2 md:gap-14">
           {/* Text side */}
           <div ref={textRef} className="space-y-6">
             <p className="font-sans text-xs uppercase tracking-[0.25em] text-ruhe-bronze">
@@ -149,8 +149,8 @@ export default function OurStorySection({ content }: OurStorySectionProps) {
         </div>
 
         {/* 3 Core Values: Creativity, Innovation, Unique + Summary Quote */}
-        <div className="mb-20 rounded-[10%] border border-white/10 bg-ruhe-midnight-surface/65 p-8 md:p-12">
-          <div className="mb-10 flex flex-col justify-between gap-4 border-b border-white/10 pb-8 md:flex-row md:items-end">
+        <div className="mb-14 rounded-[10%] border border-white/10 bg-ruhe-midnight-surface/65 p-6 md:p-9">
+          <div className="mb-7 flex flex-col justify-between gap-3 border-b border-white/10 pb-6 md:flex-row md:items-end">
             <div>
               <p className="font-sans text-[11px] uppercase tracking-[0.25em] text-ruhe-bronze">
                 CORE IDENTITY
@@ -225,7 +225,7 @@ export default function OurStorySection({ content }: OurStorySectionProps) {
         )}
 
         {/* Vision / Mission / What We Do / What We Work — elegant icon cards, below Team */}
-        <div className="mt-24 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-2">
           {/* Vision card */}
           <div className="group relative overflow-hidden rounded-[10%] border border-ruhe-bronze/30 bg-gradient-to-br from-ruhe-midnight-surface/80 to-ruhe-midnight/60 p-8 shadow-[0_12px_40px_rgba(0,0,0,0.5)] transition-all duration-500 hover:border-ruhe-bronze/60 md:p-10">
             <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-[10%] border border-ruhe-bronze/40 bg-ruhe-bronze/15">

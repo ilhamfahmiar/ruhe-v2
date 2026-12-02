@@ -18,7 +18,7 @@ export default function ServiceShowcase({
   return (
     <section
       id="services"
-      className="bg-ruhe-midnight-surface py-[88px] text-ruhe-ivory lg:py-[140px]"
+      className="bg-ruhe-midnight-surface py-16 text-ruhe-ivory lg:py-24"
     >
       <div className="mx-auto max-w-editorial px-5 md:px-10 lg:px-20">
         {/* Section Header */}

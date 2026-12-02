@@ -49,7 +49,7 @@ export default function FinalConversionSection({
     <section
       ref={sectionRef}
       id="contact"
-      className="bg-ruhe-midnight-surface py-28 md:py-44 relative overflow-hidden"
+      className="bg-ruhe-midnight-surface py-16 md:py-24 relative overflow-hidden"
       aria-labelledby="final-cta-heading"
     >
       {/* Background texture — subtle radial highlight */}

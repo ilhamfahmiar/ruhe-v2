@@ -23,7 +23,7 @@ export default function ExperienceShowcase({
   return (
     <section
       id="experiences"
-      className="relative overflow-hidden bg-ruhe-midnight py-[88px] text-ruhe-ivory lg:py-[140px]"
+      className="relative overflow-hidden bg-ruhe-midnight py-16 text-ruhe-ivory lg:py-24"
     >
       {/* Ambient midnight glow */}
       <div
