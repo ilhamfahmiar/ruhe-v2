@@ -191,7 +191,7 @@ export default function ExperienceShowcase({
               <div className="pt-2">
                 <a
                   href="#services"
-                  className="inline-flex h-11 items-center gap-2 rounded-[10%] bg-ruhe-ivory px-6 text-[11px] font-semibold uppercase tracking-[0.18em] text-ruhe-midnight transition duration-300 hover:bg-ruhe-bronze hover:text-white"
+                  className="inline-flex h-11 items-center gap-2 rounded-[20px] bg-ruhe-ivory px-6 text-[11px] font-semibold uppercase tracking-[0.18em] text-ruhe-midnight transition duration-300 hover:bg-ruhe-bronze hover:text-white"
                 >
                   <span>{current.ctaLabel}</span>
                   <ArrowUpRight className="h-4 w-4" />

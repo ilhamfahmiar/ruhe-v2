@@ -76,7 +76,7 @@ export default function SiteHeader({ onOpenConsultation }: SiteHeaderProps) {
             <button
               type="button"
               onClick={onOpenConsultation}
-              className="hidden h-11 items-center rounded-[10%] border border-white/50 bg-transparent px-6 text-[12px] font-medium uppercase tracking-[0.16em] text-white transition duration-300 hover:border-white hover:bg-white hover:text-ruhe-midnight lg:inline-flex"
+              className="hidden h-11 items-center rounded-[20px] border border-white/50 bg-transparent px-6 text-[12px] font-medium uppercase tracking-[0.16em] text-white transition duration-300 hover:border-white hover:bg-white hover:text-ruhe-midnight lg:inline-flex"
             >
               Contact Us
             </button>
@@ -85,7 +85,7 @@ export default function SiteHeader({ onOpenConsultation }: SiteHeaderProps) {
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open Navigation Menu"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-[10%] lg:hidden"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-[20px] lg:hidden"
             >
               <Menu className="h-6 w-6" />
             </button>
@@ -117,7 +117,7 @@ export default function SiteHeader({ onOpenConsultation }: SiteHeaderProps) {
               type="button"
               onClick={() => setMobileOpen(false)}
               aria-label="Close Navigation Menu"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-[10%] border border-white/20 text-white"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-[20px] border border-white/20 text-white"
             >
               <X className="h-5 w-5" />
             </button>
@@ -143,7 +143,7 @@ export default function SiteHeader({ onOpenConsultation }: SiteHeaderProps) {
                 setMobileOpen(false);
                 onOpenConsultation();
               }}
-              className="flex h-12 w-full items-center justify-center rounded-[10%] bg-ruhe-ivory text-xs font-semibold uppercase tracking-[0.18em] text-ruhe-midnight transition hover:bg-ruhe-bronze hover:text-white"
+              className="flex h-12 w-full items-center justify-center rounded-[20px] bg-ruhe-ivory text-xs font-semibold uppercase tracking-[0.18em] text-ruhe-midnight transition hover:bg-ruhe-bronze hover:text-white"
             >
               Contact Us
             </button>

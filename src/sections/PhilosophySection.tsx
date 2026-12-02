@@ -106,7 +106,7 @@ export default function PhilosophySection({ content }: PhilosophySectionProps) {
                       key={pillar.code}
                       type="button"
                       onClick={() => setActivePillar(idx)}
-                      className={`inline-flex items-center gap-2 rounded-[10%] border px-3.5 py-2 text-xs transition-all duration-300 ${
+                      className={`inline-flex items-center gap-2 rounded-[20px] border px-3.5 py-2 text-xs transition-all duration-300 ${
                         isActive
                           ? "border-ruhe-bronze bg-ruhe-bronze/20 text-white shadow-[0_6px_20px_rgba(177,139,100,0.2)]"
                           : "border-white/15 bg-white/[0.03] text-ruhe-sand/80 hover:border-white/30 hover:text-white"
@@ -125,7 +125,7 @@ export default function PhilosophySection({ content }: PhilosophySectionProps) {
 
               <a
                 href="#our-story"
-                className="mt-7 inline-flex h-11 items-center rounded-[10%] border border-white/25 px-6 text-[11px] font-semibold uppercase tracking-[0.18em] text-ruhe-ivory transition hover:border-ruhe-bronze hover:bg-ruhe-bronze hover:text-white"
+                className="mt-7 inline-flex h-11 items-center rounded-[20px] border border-white/25 px-6 text-[11px] font-semibold uppercase tracking-[0.18em] text-ruhe-ivory transition hover:border-ruhe-bronze hover:bg-ruhe-bronze hover:text-white"
               >
                 {content.ctaLabel}
               </a>

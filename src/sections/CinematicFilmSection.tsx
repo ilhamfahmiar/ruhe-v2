@@ -89,7 +89,7 @@ export default function CinematicFilmSection({
               type="button"
               onClick={prev}
               aria-label="Previous moment photo"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-[10%] border border-white/20 bg-white/5 text-white transition hover:border-ruhe-bronze hover:bg-ruhe-bronze/20"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-[20px] border border-white/20 bg-white/5 text-white transition hover:border-ruhe-bronze hover:bg-ruhe-bronze/20"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
@@ -97,14 +97,14 @@ export default function CinematicFilmSection({
               type="button"
               onClick={next}
               aria-label="Next moment photo"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-[10%] border border-white/20 bg-white/5 text-white transition hover:border-ruhe-bronze hover:bg-ruhe-bronze/20"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-[20px] border border-white/20 bg-white/5 text-white transition hover:border-ruhe-bronze hover:bg-ruhe-bronze/20"
             >
               <ChevronRight className="h-5 w-5" />
             </button>
             <button
               type="button"
               onClick={onWatchFilm}
-              className="ml-2 inline-flex h-11 items-center gap-2.5 rounded-[10%] bg-ruhe-ivory px-5 text-[11px] font-semibold uppercase tracking-[0.18em] text-ruhe-midnight transition hover:bg-ruhe-bronze hover:text-white"
+              className="ml-2 inline-flex h-11 items-center gap-2.5 rounded-[20px] bg-ruhe-ivory px-5 text-[11px] font-semibold uppercase tracking-[0.18em] text-ruhe-midnight transition hover:bg-ruhe-bronze hover:text-white"
             >
               <Play className="h-3.5 w-3.5 fill-current" />
               <span>{content.ctaLabel}</span>

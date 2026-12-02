@@ -112,7 +112,7 @@ export default function OurStorySection({ content }: OurStorySectionProps) {
             <div className="pt-2">
               <a
                 href="#contact"
-                className="inline-flex h-12 items-center gap-3 rounded-[10%] border border-white/25 px-6 font-sans text-xs uppercase tracking-[0.25em] text-ruhe-ivory transition-colors duration-300 hover:border-ruhe-bronze hover:bg-ruhe-bronze hover:text-white"
+                className="inline-flex h-12 items-center gap-3 rounded-[20px] border border-white/25 px-6 font-sans text-xs uppercase tracking-[0.25em] text-ruhe-ivory transition-colors duration-300 hover:border-ruhe-bronze hover:bg-ruhe-bronze hover:text-white"
               >
                 {content.ctaLabel}
                 <svg

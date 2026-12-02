@@ -97,13 +97,13 @@ export default function CinematicHero({ content }: CinematicHeroProps) {
           <div className="hero-cta mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
             <a
               href="#experiences"
-              className="inline-flex h-11 items-center justify-center rounded-[10%] bg-ruhe-ivory px-7 text-[12px] font-semibold uppercase tracking-[0.18em] text-ruhe-midnight transition duration-300 hover:bg-ruhe-bronze hover:text-white lg:h-12"
+              className="inline-flex h-11 items-center justify-center rounded-[20px] bg-ruhe-ivory px-7 text-[12px] font-semibold uppercase tracking-[0.18em] text-ruhe-midnight transition duration-300 hover:bg-ruhe-bronze hover:text-white lg:h-12"
             >
               {content.primaryCta}
             </a>
             <a
               href="#services"
-              className="inline-flex h-11 items-center justify-center rounded-[10%] border border-white/45 px-7 text-[12px] font-medium uppercase tracking-[0.18em] text-white transition duration-300 hover:border-white hover:bg-white/10 lg:h-12"
+              className="inline-flex h-11 items-center justify-center rounded-[20px] border border-white/45 px-7 text-[12px] font-medium uppercase tracking-[0.18em] text-white transition duration-300 hover:border-white hover:bg-white/10 lg:h-12"
             >
               {content.secondaryCta}
             </a>

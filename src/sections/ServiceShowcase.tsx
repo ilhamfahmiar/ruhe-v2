@@ -95,7 +95,7 @@ export default function ServiceShowcase({
                     {pkg.id === "exclusive" && (
                       <Link
                         href={pkg.detailHref}
-                        className="inline-flex h-12 items-center gap-1.5 rounded-[10%] border border-white/25 px-5 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition hover:border-white hover:bg-white/10"
+                        className="inline-flex h-12 items-center gap-1.5 rounded-[20px] border border-white/25 px-5 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition hover:border-white hover:bg-white/10"
                       >
                         Details
                         <ArrowUpRight className="h-3.5 w-3.5" />
@@ -104,7 +104,7 @@ export default function ServiceShowcase({
                     <button
                       type="button"
                       onClick={() => onSelectPackage(pkg.id)}
-                      className="inline-flex h-12 items-center justify-center rounded-[10%] bg-ruhe-ivory px-7 text-[12px] font-semibold uppercase tracking-[0.16em] text-ruhe-midnight transition hover:bg-ruhe-bronze hover:text-white lg:h-[52px]"
+                      className="inline-flex h-12 items-center justify-center rounded-[20px] bg-ruhe-ivory px-7 text-[12px] font-semibold uppercase tracking-[0.16em] text-ruhe-midnight transition hover:bg-ruhe-bronze hover:text-white lg:h-[52px]"
                     >
                       Select Package
                     </button>
@@ -120,7 +120,7 @@ export default function ServiceShowcase({
           <button
             type="button"
             onClick={() => onSelectPackage("exclusive")}
-            className="inline-flex h-[52px] items-center gap-2 rounded-[10%] border border-white/25 px-6 text-[12px] font-semibold uppercase tracking-[0.18em] text-ruhe-ivory transition hover:border-ruhe-bronze hover:bg-ruhe-bronze hover:text-white"
+            className="inline-flex h-[52px] items-center gap-2 rounded-[20px] border border-white/25 px-6 text-[12px] font-semibold uppercase tracking-[0.18em] text-ruhe-ivory transition hover:border-ruhe-bronze hover:bg-ruhe-bronze hover:text-white"
           >
             EXPLORE ALL SERVICES
             <ArrowUpRight className="h-4 w-4" />

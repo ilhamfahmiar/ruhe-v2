@@ -65,7 +65,7 @@ export default function VideoPlayerModal({
           type="button"
           onClick={onClose}
           aria-label="Close Film Player"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-white/20 text-white transition hover:bg-white hover:text-ruhe-charcoal"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-[20px] border border-white/20 text-white transition hover:bg-white hover:text-ruhe-charcoal"
         >
           <X className="h-5 w-5" />
         </button>
@@ -95,7 +95,7 @@ export default function VideoPlayerModal({
             type="button"
             onClick={() => setPlaying((p) => !p)}
             aria-label={playing ? "Pause Reel" : "Play Reel"}
-            className="inline-flex h-11 items-center gap-2 rounded-[4px] border border-white/25 px-4 text-xs font-medium uppercase tracking-[0.14em] text-white transition hover:bg-white hover:text-ruhe-charcoal"
+            className="inline-flex h-11 items-center gap-2 rounded-[20px] border border-white/25 px-4 text-xs font-medium uppercase tracking-[0.14em] text-white transition hover:bg-white hover:text-ruhe-charcoal"
           >
             {playing ? (
               <>
@@ -114,7 +114,7 @@ export default function VideoPlayerModal({
               setIndex((prev) => (prev - 1 + scenes.length) % scenes.length)
             }
             aria-label="Previous Scene"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-white/20 text-white transition hover:bg-white hover:text-ruhe-charcoal"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-[20px] border border-white/20 text-white transition hover:bg-white hover:text-ruhe-charcoal"
           >
             <ChevronLeft className="h-4 w-4" />
           </button>
@@ -122,7 +122,7 @@ export default function VideoPlayerModal({
             type="button"
             onClick={() => setIndex((prev) => (prev + 1) % scenes.length)}
             aria-label="Next Scene"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-white/20 text-white transition hover:bg-white hover:text-ruhe-charcoal"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-[20px] border border-white/20 text-white transition hover:bg-white hover:text-ruhe-charcoal"
           >
             <ChevronRight className="h-4 w-4" />
           </button>

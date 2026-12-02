@@ -105,7 +105,7 @@ export default function FinalConversionSection({
             {/* Primary */}
             <button
               onClick={onOpenConsultation}
-              className="inline-flex items-center justify-center gap-3 rounded-[10%] px-10 py-4 bg-ruhe-bronze text-white font-sans text-xs tracking-[0.25em] uppercase hover:bg-ruhe-bronze/90 active:scale-[0.98] transition-all duration-200"
+              className="inline-flex items-center justify-center gap-3 rounded-[20px] px-10 py-4 bg-ruhe-bronze text-white font-sans text-xs tracking-[0.25em] uppercase hover:bg-ruhe-bronze/90 active:scale-[0.98] transition-all duration-200"
               aria-label="Open consultation form"
             >
               {content.primaryCta}
@@ -123,7 +123,7 @@ export default function FinalConversionSection({
             {/* Secondary */}
             <a
               href="#contact"
-              className="inline-flex items-center justify-center rounded-[10%] px-10 py-4 border border-ruhe-sand/30 text-ruhe-sand font-sans text-xs tracking-[0.25em] uppercase hover:border-ruhe-sand hover:text-ruhe-ivory transition-colors duration-200"
+              className="inline-flex items-center justify-center rounded-[20px] px-10 py-4 border border-ruhe-sand/30 text-ruhe-sand font-sans text-xs tracking-[0.25em] uppercase hover:border-ruhe-sand hover:text-ruhe-ivory transition-colors duration-200"
             >
               {content.secondaryCta}
             </a>

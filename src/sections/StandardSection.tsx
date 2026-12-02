@@ -67,32 +67,32 @@ export default function StandardSection({ headline, standards }: StandardSection
           </p>
         </div>
 
-        {/* Compact 2x2 Luxury Editorial Grid */}
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+        {/* Compact 1-Row (4-Column) Luxury Editorial Grid */}
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {standards.map((s) => (
             <article
               key={s.number}
               className="standard-card group overflow-hidden rounded-[10%] border border-white/10 bg-ruhe-midnight-surface/55 transition-colors duration-300 hover:border-ruhe-bronze/40"
             >
-              <div className="relative aspect-[16/9] w-full overflow-hidden">
+              <div className="relative aspect-[16/10] w-full overflow-hidden">
                 <Image
                   src={s.image}
                   alt={s.imageAlt}
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  sizes="(max-width: 768px) 100vw, 50vw"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ruhe-midnight via-ruhe-midnight/30 to-transparent" />
-                <span className="absolute left-5 top-4 rounded-[10%] border border-white/20 bg-black/40 px-3 py-1 font-mono text-[11px] tracking-[0.2em] text-ruhe-bronze backdrop-blur-sm">
+                <span className="absolute left-4 top-3 rounded-[10%] border border-white/20 bg-black/40 px-2.5 py-0.5 font-mono text-[10px] tracking-[0.2em] text-ruhe-bronze backdrop-blur-sm">
                   {s.number}
                 </span>
               </div>
 
-              <div className="p-6 md:p-7">
-                <h3 className="font-display text-2xl leading-tight text-white md:text-3xl">
+              <div className="p-5">
+                <h3 className="font-display text-xl leading-tight text-white md:text-2xl">
                   {s.title}
                 </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-ruhe-sand/80 md:text-[15px]">
+                <p className="mt-2 text-xs leading-relaxed text-ruhe-sand/80 md:text-sm">
                   {s.description}
                 </p>
               </div>

@@ -100,7 +100,7 @@ export default function ConsultationModal({
           type="button"
           onClick={resetAndClose}
           aria-label="Close Consultation"
-          className="absolute right-5 top-5 inline-flex h-10 w-10 items-center justify-center rounded-[4px] border border-ruhe-charcoal/15 text-ruhe-charcoal transition hover:bg-ruhe-charcoal hover:text-white"
+          className="absolute right-5 top-5 inline-flex h-10 w-10 items-center justify-center rounded-[20px] border border-ruhe-charcoal/15 text-ruhe-charcoal transition hover:bg-ruhe-charcoal hover:text-white"
         >
           <X className="h-4 w-4" />
         </button>
@@ -123,7 +123,7 @@ export default function ConsultationModal({
             <button
               type="button"
               onClick={resetAndClose}
-              className="mt-8 inline-flex h-12 items-center justify-center rounded-[4px] bg-ruhe-charcoal px-8 text-xs font-medium uppercase tracking-[0.16em] text-ruhe-ivory transition hover:bg-ruhe-bronze"
+              className="mt-8 inline-flex h-12 items-center justify-center rounded-[20px] bg-ruhe-charcoal px-8 text-xs font-medium uppercase tracking-[0.16em] text-ruhe-ivory transition hover:bg-ruhe-bronze"
             >
               Return to Ruhe
             </button>
@@ -247,7 +247,7 @@ export default function ConsultationModal({
               <button
                 type="submit"
                 disabled={submitting}
-                className="flex h-[52px] w-full items-center justify-center rounded-[4px] bg-ruhe-charcoal text-xs font-semibold uppercase tracking-[0.18em] text-ruhe-ivory transition hover:bg-ruhe-bronze disabled:opacity-60"
+                className="flex h-[52px] w-full items-center justify-center rounded-[20px] bg-ruhe-charcoal text-xs font-semibold uppercase tracking-[0.18em] text-ruhe-ivory transition hover:bg-ruhe-bronze disabled:opacity-60"
               >
                 {submitting ? "Submitting..." : "Submit Consultation"}
               </button>
